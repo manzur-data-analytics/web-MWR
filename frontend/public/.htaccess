@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Si el pedido es un archivo o carpeta real, se sirve tal cual
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Cualquier otra ruta (/gastronomia, /experiencias, etc.) devuelve index.html
+  RewriteRule ^ index.html [L]
+</IfModule>

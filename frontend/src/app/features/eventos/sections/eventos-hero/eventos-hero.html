@@ -1,6 +1,6 @@
 <section class="page-hero relative overflow-hidden">
     <!-- Imagen -->
-    <img src="images/secciones/eventos/hero/hotel-0141.png" alt="" fetchpriority="high"
+    <img src="images/secciones/eventos/hero/hotel-0141.webp" alt="" fetchpriority="high"
         class="absolute inset-0 w-full h-full object-cover">
 
     <!-- Overlay -->
@@ -17,7 +17,7 @@
             <span class="uppercase tracking-[0.3em] text-brand-sand text-xs sm:text-sm">
                 {{ 'EVENTS.HERO.SUBTITLE' | transloco }}
             </span>
-            <h1 class="mt-5 sm:mt-6 font-title text-4xl sm:text-5xl xl:text-7xl font-light leading-tight text-white">
+            <h1 class="mt-5 sm:mt-6 font-title text-4xl sm:text-5xl xl:text-6xl font-light leading-tight text-white">
                 {{'EVENTS.HERO.TITLE' | transloco}}
             </h1>
 
@@ -29,7 +29,7 @@
 
             <div class="flex flex-col sm:flex-row sm:items-center gap-5 sm:gap-8 mt-10 sm:mt-12">
 
-                <a href="#cotizacion"
+                <a href="#formulario-cotizacion" (click)="$event.preventDefault(); scroll.scrollTo('#formulario-cotizacion', 2)"
                     class="site-button site-button--hero">
                     <span>
                         {{'EVENTS.HERO.BUTTON' | transloco}}

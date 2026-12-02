@@ -1,4 +1,5 @@
 {
+    "MENU_MODAL": { "CLOSE": "Close menu" },
     "WHATSAPP": {
         "MESSAGE": "Hi, I'd like to ask about...",
         "LABEL": "Contact us on WhatsApp"
@@ -28,7 +29,7 @@
             "PREVIEW": {
                 "SUBTITLE": "Dining",
                 "TITLE": "Hilario Restaurante & Wine Bar",
-                "DESCRIPTION": "Two ways to discover the flavors of northern Argentina: a tasting menu in the restaurant and, on the terraces, sharing plates paired with wines from our winery, El Bayeh.",
+                "DESCRIPTION": "Two ways to discover the flavors of northern Argentina: a tasting menu and sharing plates paired with wines from our winery, El Bayeh.",
                 "BUTTON": "Discover gastronomy"
             }
         },
@@ -115,7 +116,7 @@
     "GASTRONOMY": {
         "HERO": {
             "SUBTITLE": "Hilario Restaurant",
-            "TITLE": "A gastronomic experience that celebrates the territory.",
+            "TITLE": "A gastronomic experience that celebrates the territory",
             "DESCRIPTION": "A restaurant that revives the flavors, ingredients and traditions of northern Argentina, reinterpreting them through a contemporary lens.",
             "RESERVE": "Book a table",
             "MENU": "View menu",
@@ -139,13 +140,14 @@
             },
             "DISH_SUBTITLE": "Hilario",
             "DISH_TITLE": "Flavors and corners of the house",
-            "DISH1": "Smoked trout",
+            "DISH1": "TROUT GRAVLAX",
             "DISH2": "Our clay oven",
             "DISH3": "Pavlova with cayote"
         },
         "CTA": {
             "SUBTITLE": "Book your experience",
             "TITLE": "A table in the heart of the Quebrada",
+            "HOURS": "Opening hours: Thursday to Monday, 11 am to 8 pm.",
             "DESCRIPTION": "Hilario opens its doors in Maimará with a culinary offering designed to create a unique experience.",
             "BUTTON": "Book a table",
             "MENU": "View menu",
@@ -213,6 +215,9 @@
             "STAT2_LABEL": "Exclusive venues",
             "STAT3_NUMBER": "100%",
             "STAT3_LABEL": "Personalized service",
+            "SENDING": "Sending...",
+            "SUCCESS": "Your request has been sent. We will contact you soon.",
+            "ERROR": "We couldn't send your request. Please try again.",
             "EVENT_TYPE": "Event type",
             "WEDDING": "Wedding",
             "SOCIAL": "Social event",
@@ -235,7 +240,7 @@
             "SUBTITLE": "Wine Spa · Opening 2027",
             "TITLE": "A space of calm overlooking the hills",
             "DESCRIPTION": "A Wine Spa designed to slow down: water, warmth and treatments inspired by the wines from our winery, with the Paleta del Pintor as a backdrop.",
-            "BUTTON": "BOOK"
+            "BUTTON": "I WANT TO RECEIVE UPDATES"
         },
         "GALLERY": {
             "SUBTITLE": "Spaces",
@@ -252,20 +257,19 @@
             "SUBTITLE": "Treatments",
             "TITLE": "Rituals inspired by wine",
             "DESCRIPTION": "We are preparing a treatment menu drawing on the properties of the vine and the wines of Bodega El Bayeh. You will be able to discover it very soon.",
-            "BUTTON": "BOOK"
+            "BUTTON": "I WANT TO RECEIVE UPDATES"
         }
     },
     "EXPERIENCES": {
         "HERO": {
             "SUBTITLE": "Experiences",
-            "TITLE": "Special moments in Maimará",
+            "TITLE": "Special moments",
             "DESCRIPTION": "A picnic in the gardens facing the Paleta del Pintor, a tasting of wines from our winery, and experiences tailored to you.",
-            "BUTTON": "Discover experiences"
+            "BUTTON": "Book experience"
         },
         "SIGNATURE": {
             "SUBTITLE": "Our experiences",
             "TITLE": "Moments You'll Always Remember",
-            "DESCRIPTION": "Two ways to enjoy Maimará: a picnic in the gardens and a journey through the wines from our winery.",
             "VIEW_GALLERY": "View gallery",
             "RESERVE": "Book",
             "PANEL_DURATION": "Duration",
@@ -297,7 +301,7 @@
             "WINE_DESC": "A journey through the wines of Bodega El Bayeh in our Wine Bar, overlooking the hills. Wines made with grapes from different corners of the Quebrada: from the Criolla of small growers to the reds from the estate at 2,700 metres above sea level.",
             "WINE_DURATION": "2 hours",
             "WINE_AVAILABILITY": "Thursday to Monday, 11 am to 8 pm",
-            "WINE_MODE": "At the Wine Bar",
+            "WINE_MODE": "Hilario Restaurante",
             "BODEGA_CATEGORY": "Wine Tourism",
             "BODEGA_TITLE": "Exclusive Winery Tour",
             "BODEGA_DESC": "Discover the vineyards and historic wine cellars of one of the region's finest wineries, including private transportation and a guided tasting.",
@@ -427,10 +431,11 @@
         },
         "STORY": {
             "SUBTITLE": "Our history",
-            "PARAGRAPH1": "The family's story in the north began almost a hundred years ago. Pedro, Fernando and Daniel's father, traveled through the Quebrada buying fruit and vegetables from growers in each village. Those journeys sparked a love for Maimará that his sons have always carried with them.",
-            "PARAGRAPH2": "In 2010, Fernando and Daniel began imagining a hotel on the hillside, facing the Paleta del Pintor, to welcome visitors to the Quebrada and share everything this land had given them. From the very first day, they knew it could not be just any hotel: it had to grow out of this place and its people.",
-            "PARAGRAPH3": "They worked with local builders, using local techniques and materials, and stones from the Río Grande, brought one by one to build the gardens' dry-stone walls. From the foundations up, every wall sought to reflect the culture of the villages surrounding Maimará.",
-            "PARAGRAPH4": "Today, their children run El Bayeh winery, and the estate's wines are the heart that brings Maimará Wine Resort to life. The spirit remains the same as it was more than fifteen years ago: to open the doors and share their love for this land with everyone who arrives."
+            "PARAGRAPH1": "The Manzur family settled in Jujuy Province in the early 20th century, led by Lebanese immigrant Boutros Manzur El Bayeh, who made his living trading local produce. His son Pedro followed in his footsteps in the Quebrada de Humahuaca and settled in Maimará, where he continued the agricultural trade into the early 21st century.",
+            "PARAGRAPH2": "Beginning in 2010, Daniel and Fernando, Pedro's sons, brought the family's third generation to Maimará with youthful drive. As heirs to this land, they have remained deeply attached to it and cared for it with enduring affection.",
+            "PARAGRAPH3": "Immersed in Maimará's extraordinary landscape, Daniel and Fernando brought their vision to life by building a hotel opposite the celebrated Painter's Palette. The walls and stone terraces surrounding it are built with the many-colored stones carried by tributaries of the Río Grande de Humahuaca, tying the hotel to the mountain landscape and to the ancient cultures that flourished here.",
+            "PARAGRAPH4": "Visitors to the Quebrada de Humahuaca will find in Maimará the warmth and hospitality offered to all who come, and will be invited to share in all this land has given the family.",
+            "PARAGRAPH5": "Today, Daniel and Fernando's children—the fourth generation—have developed the vineyards and El Bayeh Winery, named in tribute to the family's pioneer. El Bayeh wines are the heart that animates life at Maimará Wine Resort, guided by a spirit that has always endured: opening the doors and sharing a love for this land with everyone who arrives."
         },
         "GALLERY": {
             "LABEL": "Resort gallery",

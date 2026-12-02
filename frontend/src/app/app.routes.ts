@@ -16,6 +16,7 @@ export const routes: Routes = [
     { path: 'spa', component: Spa },
     { path: 'experiencias', component: Experiencias },
     { path: 'nosotros', component: Nosotros },
-    { path: 'nosotros-2', component: Nosotros2 }
+    { path: 'nosotros-2', component: Nosotros2 },
+    { path: '**', redirectTo: '' }
 
 ];
